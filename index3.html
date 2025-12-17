@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>استایل‌ها | NOVAN barbershop</title>
+
+  <script>
+    (function () {
+      try {
+        const t = localStorage.getItem("novan-theme");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index4.html" class="special-link">رزرو نوبت</a>
+      <a href="index.html#about-us">درباره ما</a>
+
+      <div class="nav-item has-dropdown">
+        <a href="index3.html" class="nav-link">استایل‌ها</a>
+        <div class="dropdown">
+          <a href="index3.html#hair">گالری مدل مو</a>
+          <a href="index3.html#beard">گالری ریش</a>
+          <a href="index3.html#before-after">قبل و بعد</a>
+          <a href="index3.html#trends">ترندهای این ماه</a>
+        </div>
+      </div>
+
+      <div class="nav-item has-dropdown">
+        <a href="index2.html" class="nav-link">خدمات</a>
+        <div class="dropdown">
+          <a href="index2.html#simple">اصلاح ساده مردانه</a>
+          <a href="index2.html#fade">مدل فید و مدرن</a>
+          <a href="index2.html#beard">اصلاح ریش</a>
+          <a href="index2.html#groom">پکیج داماد</a>
+        </div>
+      </div>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="تغییر به حالت تیره" title="حالت تیره">
+        <i class="fa fa-moon-o" aria-hidden="true"></i>
+      </button>
+    </nav>
+
+    <a href="index.html">
+      <img src="images/icon2.jpg" alt="NOVAN" class="img">
+    </a>
+  </header>
+
+  <main>
+    <section class="styles-hero">
+      <div class="styles-hero-inner">
+        <h1>استایل‌ها</h1>
+ 
+        <div class="styles-tabs">
+          <a class="tab" href="#hair">گالری مدل مو</a>
+          <a class="tab" href="#beard">گالری ریش</a>
+          <a class="tab" href="#before-after">قبل و بعد</a>
+          <a class="tab" href="#trends">ترندهای این ماه</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="styles-section" id="hair">
+      <h2 class="section-title">گالری مدل مو</h2>
+      <p class="section-sub">عکس‌ها را با نمونه‌های خودتان جایگزین کنید.</p>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <div class="ph"><img src="images/fade.jpg" alt="Skin Fade"></div>
+          <h3>Skin Fade</h3>
+          <span>فید تمیز + خط دور</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/taper.jpg" alt="Taper Fade"></div>
+          <h3>Taper Fade</h3>
+          <span>طبیعی و رسمی</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/textured.jpg" alt="Textured Crop"></div>
+          <h3>Textured Crop</h3>
+          <span>مدرن و راحت</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/business.jpg" alt="Business Cut"></div>
+          <h3>Business Cut</h3>
+          <span>مرتب برای محیط کار</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Pompadour.jpg" alt="Pompadour"></div>
+          <h3>Pompadour</h3>
+          <span>حجم‌دهی حرفه‌ای</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/buzz.jpg" alt="Buzz Cut"></div>
+          <h3>Buzz Cut</h3>
+          <span>سریع و مینیمال</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="styles-section" id="beard">
+      <h2 class="section-title">گالری ریش</h2>
+      <p class="section-sub">فرم‌دهی ریش متناسب با صورت و سلیقه.</p>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Short Boxed.jpg" alt="Short Boxed"></div>
+          <h3>Short Boxed</h3>
+          <span>ریش کوتاه و دقیق</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Stubble.jpg" alt="Stubble"></div>
+          <h3>Stubble</h3>
+          <span>ته‌ریش مرتب</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Full Beard.jpg" alt="Full Beard"></div>
+          <h3>Full Beard</h3>
+          <span>پرپشت + لاین تمیز</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Goatee.jpg" alt="Goatee"></div>
+          <h3>Goatee</h3>
+          <span>سبک کلاسیک</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Line-up.jpg" alt="Line-up"></div>
+          <h3>Line-up</h3>
+          <span>خط‌گیری حرفه‌ای</span>
+        </article>
+
+        <article class="gallery-card">
+          <div class="ph"><img src="images/Hot Towel Shave.jpg" alt="Hot Towel Shave"></div>
+          <h3>Hot Towel Shave</h3>
+          <span>اصلاح سنتی با تیغ</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="styles-section" id="trends">
+      <h2 class="section-title">ترندهای این ماه</h2>
+      <p class="section-sub">چند پیشنهاد سریع برای انتخاب استایل.</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <h3>Low Fade + Textured Top</h3>
+          <p>فید پایین با بالای تکسچر؛ هم روزمره هم شیک.</p>
+        </div>
+        <div class="trend-card">
+          <h3>Mid Fade + Line-up</h3>
+          <p>خط‌گیری تمیز کنار پیشانی و شقیقه‌ها؛ ظاهر تیز و دقیق.</p>
+        </div>
+        <div class="trend-card">
+          <h3>Classic Cut + Natural Beard</h3>
+          <p>انتخاب امن و رسمی؛ مناسب جلسات و محیط کاری.</p>
+        </div>
+        <div class="trend-card">
+          <h3>Hot Towel Shave</h3>
+          <p>تجربه‌ی اصلاح سنتی با حوله داغ و تیغ برای پوست تمیز.</p>
+        </div>
+      </div>
+
+      <div class="styles-cta">
+        <a href="index4.html" class="styles-btn">رزرو نوبت</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101639.31263992813!2d49.52240952411944!3d37.24228525283422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ff5620d43f15675%3A0x41dd40f9931cfbf6!2sRasht%2C%20Gilan%20Province%2C%20Iran!5e0!3m2!1sen!2s!4v1765370844362!5m2!1sen!2s"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div dir="rtl" class="inform">
+      <p><i class="fa">&#xf095;</i> شماره تماس: 01333452322</p>
+      <p><i class="fa">&#xf16d;</i> اینستاگرام: @novan_barbershop</p>
+      <p><i class="fa">&#xf2c6;</i> تلگرام: https://t.me/novan_team</p>
+      <p><i class="fa">&#xf017;</i> ساعت کاری: شنبه تا پنجشنبه ۹ صبح تا ۱۱ شب</p>
+    </div>
+
+        <div class="footer-nav">
+            <a href="index4.html">رزرو نوبت</a>
+            <a href="index.html#about-us">درباره ما</a>
+            <a href="index3.html">استایل‌ها</a>
+            <a href="index2.html">خدمات</a>
+        </div>
+  </footer>
+
+</body>
+</html>

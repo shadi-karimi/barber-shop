@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVAN barbershop</title>
+
+    <!-- Theme pre-load (prevent flash) -->
+    <script>
+      (function () {
+        try {
+          const t = localStorage.getItem("novan-theme");
+          if (t === "dark" || t === "light") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Theme logic -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index4.html" class="special-link">رزرو نوبت</a>
+            <a href="index.html#about-us">درباره ما</a>
+
+            <div class="nav-item has-dropdown">
+                <a href="index3.html" class="nav-link">استایل‌ها</a>
+                <div class="dropdown">
+                    <a href="index3.html#hair">گالری مدل مو</a>
+                    <a href="index3.html#beard">گالری ریش</a>
+                    <a href="index3.html#before-after">قبل و بعد</a>
+                    <a href="index3.html#trends">ترندهای این ماه</a>
+                </div> 
+           </div>
+
+           <div class="nav-item has-dropdown">
+                <a href="index2.html" class="nav-link">خدمات</a>
+                <div class="dropdown">
+                    <a href="index2.html#simple">اصلاح ساده مردانه</a>
+                    <a href="index2.html#fade">مدل فید و مدرن</a>
+                    <a href="index2.html#beard">اصلاح ریش</a>
+                    <a href="index2.html#groom">پکیج داماد</a>
+                </div>
+            </div>
+
+             <button type="button" class="theme-toggle" id="themeToggle" aria-label="تغییر به حالت تیره" title="حالت تیره">
+              <i class="fa fa-moon-o" aria-hidden="true"></i>
+            </button>
+        </nav>
+
+        <a href="index.html">
+            <img src="images/icon2.jpg" alt="NOVAN" class="img">
+        </a>    
+    </header>
+
+    <main>
+
+        <section class="sec1">
+            <img src="images/Barber Shop Photo.jpg" alt="" class="im2">
+            <div class="info-title">
+                <h1>آرایشگاه نووان</h1>
+                <p>اصلاح و استایل مردانه با تمرکز روی جزئیات و احترام به وقت شما</p>
+                <a href="index4.html" class="special-link alink">اکنون رزرو کنید</a>
+             </div>
+            <img src="images/fdg.jpg" alt="" class="im1">
+        </section>
+        
+        <section class="sec2" id="services">
+            <div class="dv1">
+                <h2>خدمات ما</h2>
+                <p>در نووان، هر خدمت با دقت طراحی شده تا هم ظاهرت بی‌نقص شود، هم تجربهٔ آرایشگاه برایت لذت‌بخش و بدون استرس باشد.</p>
+            </div>
+
+            <div class="dv2">
+                <div>
+                    <h2>اصلاح کلاسیک مردانه</h2>
+                    <p> اصلاح تمیز و مرتب خط دور سر؛ مناسب استایل روزمره و محیط کار. سریع، دقیق و بدون حاشیه.</p>
+                </div>
+                <div>
+                    <h2>اصلاح و فید مدرن</h2>
+                    <p> فید‌های حرفه‌ای با خطوط تمیز و حجم‌دهی اصولی؛ برای ظاهری امروزی و متفاوت.</p>
+                </div>
+                <div>
+                    <h2>اصلاح ریش و فریم صورت</h2>
+                    <p>فرم‌دهی ریش با تیغ و قیچی دقیق، تنظیم خط ریش متناسب با فرم چهره و سلیقهٔ شما.</p>
+                </div>
+            </div>
+
+            <div class="dv3">
+                <div>
+                    <h2>شست‌وشو و استایل مو</h2>
+                    <p> شست‌وشوی تخصصی با محصولات حرفه‌ای و براشینگ نهایی؛ آمادهٔ خروج بی‌دغدغه از آرایشگاه.</p>
+                </div>
+                <div>
+                    <h2>پکیج کامل مو و ریش</h2>
+                    <p> اصلاح مو (کلاسیک یا فید) به‌همراه آرایش ریش؛ انتخابی ایده‌آل برای بهترین نسخهٔ خودت.</p>
+                </div>
+                <div>
+                    <h2>پکیج ویژهٔ داماد</h2>
+                    <p> آماده‌سازی کامل داماد شامل اصلاح مو و ریش، ماسک صورت و استایل نهایی؛ برای روزی که همه نگاه‌ها به توست.</p>
+                </div>
+            </div>
+            <a href="index2.html" class="service-abutton">تمامی خدمات ما </a>
+        </section>
+
+        <section class="sec3" id="about-us">
+            <h2>درباره تیم ما</h2>
+            <p>نووان از سال ۱۳۹۸ به‌عنوان یک آرایشگاه تخصصی مردانه در رشت فعالیت می‌کند. ما باور داریم پیرایش تنها کوتاه‌کردن مو نیست؛ بلکه تجربه‌ای کامل برای ارتقای ظاهر و اعتمادبه‌نفس است. تیم نووان متشکل از آرایشگران مجرب با مدارک بین‌المللی است که همواره تازه‌ترین متدهای فید، فرم‌دهی ریش و براشینگ حرارتی را دنبال می‌کنند. با استفاده از ابزار استریل، محصولات اورجینال و برنامهٔ آموزشی مستمر، سلامت و رضایت مشتری را در اولویت قرار می‌دهیم. رزرو آنلاین و پذیرش دقیق در ساعت مقرر تضمین می‌کند وقت شما تلف نشود و از لحظه ورود تا خروج در محیطی حرفه‌ای و آرام باشید.</p> 
+        </section>
+        
+        <section class="sec4">
+            <div class="team-title">
+                <h2>اعضای تیم ما</h2>
+            </div>
+            <div class="man1">
+                <img src="images/m1.png" alt="">
+                <h4>کامران نادری</h4>
+                <p>مستر باربر (کوتاهی کلاسیک/Business Cut + فرم‌دهی و خط‌گیری ریش)</p>
+            </div>
+            <div class="man2">
+                <img src="images/m2.png" alt="">
+                <h4>آرین شریفی</h4>
+                <p>اسپشیالیست فید و استایلینگ مدرن (Skin Fade، تکسچر، مدل‌های روز)</p>
+            </div>
+            <div class="man3">
+                <img src="images/m3.png" alt="">
+                <h4>ناصر فرهمند</h4>
+                <p>استاد اصلاح سنتی با تیغ (Hot Towel + شیو دقیق + ریش‌تراشی و خط‌گیری حرفه‌ای)</p>
+            </div>
+        </section>
+
+        <section class="sec5">
+            <div>
+                <img src="images/place.png" alt="">
+            </div>
+            <div>
+                <h2>مغازه ما</h2>
+                <p>شعبهٔ اصلی نووان در خیابان گلسار، نبش کوچهٔ ۳۵ رشت واقع شده است. سالن دارای دو صندلی VIP با نورپردازی استاندارد، سیستم تهویهٔ مطبوع، اینترنت Wi-Fi رایگان و موسیقی ملایم است تا تجربه‌ای دلپذیر فراهم شود. تمام ابزار پس از هر مشتری در دستگاه UVC ضدعفونی می‌شود و کف‌سازی ضدلغزش، ایمنی کامل را تضمین می‌کند. جای پارک اختصاصی پشت ساختمان و دسترسی آسان به خطوط اتوبوس، مراجعهٔ شما را سریع و بی‌دغدغه می‌سازد.</p>
+            </div>
+        </section>
+
+        <section class="sec6" id="rating">
+          <div class="rating-wrap">
+            <h2>به ما امتیاز دهید</h2>
+            <p>تجربه‌تان چطور بود؟ با یک امتیاز و یک نظر کوتاه به بهتر شدن خدمات کمک کنید.</p>
+
+            <form class="rating-form" action="#" method="post">
+              <div class="stars" aria-label="امتیاز شما">
+                <input type="radio" id="star5" name="rating" value="5" required>
+                <label for="star5" title="عالی">★</label>
+
+                <input type="radio" id="star4" name="rating" value="4">
+                <label for="star4" title="خیلی خوب">★</label>
+
+                <input type="radio" id="star3" name="rating" value="3">
+                <label for="star3" title="خوب">★</label>
+
+                <input type="radio" id="star2" name="rating" value="2">
+                <label for="star2" title="متوسط">★</label>
+
+                <input type="radio" id="star1" name="rating" value="1">
+                <label for="star1" title="ضعیف">★</label>
+              </div>
+
+              <textarea name="comment" rows="4" placeholder="اگر دوست دارید، چند کلمه درباره‌ی اصلاح، برخورد، تمیزی یا زمان‌بندی بنویسید…"></textarea>
+
+              <button type="submit" class="rating-btn">ثبت امتیاز</button>
+              <small class="rating-note">۱=ضعیف، ۵=عالی — بازخورد شما مستقیم برای بهبود کیفیت استفاده می‌شود.</small>
+            </form>
+          </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101639.31263992813!2d49.52240952411944!3d37.24228525283422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ff5620d43f15675%3A0x41dd40f9931cfbf6!2sRasht%2C%20Gilan%20Province%2C%20Iran!5e0!3m2!1sen!2s!4v1765370844362!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        
+        <div dir="rtl" class="inform">
+            <p><i class="fa">&#xf095;</i>شماره تماس: 01333452322 </p>
+            <p><i class="fa">&#xf16d;</i>آدرس اینستاگرام: novan_barbershop@ </p>
+            <p><i class="fa">&#xf2c6;</i>آدرس کانال تلگرامی: https://t.me/novan_team </p>
+            <p><i class="fa">&#xf017;</i>ساعت کاری: شنبه تا پنجشنبه از ساعت 9 صبح تا 11 شب.</p>
+        </div>
+
+        <div class="footer-nav">
+            <a href="index4.html">رزرو نوبت</a>
+            <a href="index.html#about-us">درباره ما</a>
+            <a href="index3.html">استایل‌ها</a>
+            <a href="index2.html">خدمات</a>
+        </div>
+    </footer>
+    <div id="dropdownLayer" class="dropdown-layer" dir="rtl"></div>
+
+</body>
+</html>
